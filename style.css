@@ -1,0 +1,67 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #f7f5f2;
+  color: #333;
+}
+
+nav {
+  background: #3a4f7a;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  margin: 0 20px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  border-bottom: 2px solid #ffcc70;
+}
+
+.hero {
+  background-image: url("https://images.unsplash.com/photo-1615874959474-d609969a20ed");
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-text {
+  background: rgba(0,0,0,0.6);
+  color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.container {
+  padding: 50px;
+  text-align: center;
+}
+
+.card-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+}
+
+.card {
+  background: #fff;
+  width: 260px;
+  padding: 20px;
+  border-radius: 15
